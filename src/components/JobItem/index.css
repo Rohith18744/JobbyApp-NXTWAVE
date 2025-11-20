@@ -1,0 +1,61 @@
+.link-JobItem {
+  text-decoration: none;
+  color: #ffffff;
+}
+.ji-li {
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  background-color: #272727;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.star-img {
+  color: #fbbf24;
+  margin-right: 5px;
+}
+.row-container {
+  display: flex;
+  align-items: center;
+}
+.col-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.company-img {
+  height: 50px;
+  margin-right: 10px;
+}
+.title-ji {
+  font-weight: 500;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+.loc-container {
+  margin-top: 30px;
+  margin-right: 20px;
+}
+.loc-name {
+  margin-left: 5px;
+}
+.type-name {
+  margin-left: 10px;
+}
+.sp-btw {
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+.package {
+  margin-top: 30px;
+}
+.desc {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.job-desc {
+  font-size: 13px;
+}

@@ -1,0 +1,27 @@
+.li-sji {
+  background-color: #272727;
+  width: 25vw;
+  height: 68vh;
+  border-radius: 20px;
+  margin-right: 30px;
+  margin-bottom: 20px;
+  padding: 30px;
+}
+.link-sji {
+  color: #ffffff;
+  text-decoration: none;
+}
+.desc-container-sji {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+.desc-title-sji {
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+.jobdesc-title-sji {
+  color: #f1f5f9;
+  font-size: 15px;
+}

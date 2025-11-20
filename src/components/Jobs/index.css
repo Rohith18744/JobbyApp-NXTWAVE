@@ -1,0 +1,126 @@
+.jobs-cont1 {
+  display: flex;
+  flex-direction: column;
+  background-color: #000000;
+  min-height: 100vh;
+}
+.jobs-cont2 {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.search-container {
+  width: 300px;
+  border: 1px solid #7e858e;
+  margin-top: 10px;
+  padding: 5px;
+  padding-left: 10px;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 80px;
+}
+.search-input {
+  background: inherit;
+  border-width: 0px;
+  outline: none;
+  width: 100%;
+  color: #ffffff;
+}
+.search-icon {
+  color: #ffffff;
+}
+.search-btn {
+  background: none;
+  outline: none;
+  border-width: 0px;
+}
+.profile-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  width: 20vw;
+  height: 30vh;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+.rahul-profile-image {
+  height: 50px;
+  margin-bottom: 5px;
+}
+.rahul-name {
+  color: #6366f1;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 500;
+}
+.rahul-bio {
+  color: #475569;
+  font-size: 13px;
+  font-family: 500;
+}
+.line-cont1 {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #7e858e;
+  width: 250px;
+}
+.ul-jobs {
+  list-style-type: none;
+  color: #ffffff;
+  align-self: flex-start;
+  padding: 0px;
+}
+.label-input {
+  margin-left: 10px;
+}
+.type-p {
+  color: #ffffff;
+  margin-bottom: 15px;
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: 500;
+}
+.li-jobs {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+}
+.merger-cont {
+  display: flex;
+}
+.right-container {
+  padding-left: 30px;
+  padding-top: 15px;
+}
+.jobs-ul {
+  list-style-type: none;
+  margin-top: 20px;
+  margin-right: 40px;
+}
+.failed-btn-api {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.no-jobs-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #ffffff;
+  width: 60vw;
+}
+.no-jobs-img {
+  height: 50vh;
+}
+.no-jobs-h1 {
+  font-weight: 500;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.no-jobs-p {
+  color: #f1f5f9;
+}

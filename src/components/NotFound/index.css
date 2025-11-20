@@ -1,0 +1,13 @@
+.not-found-cont {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  background-color: #000000;
+  height: 100vh;
+}
+.nf-h1 {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
